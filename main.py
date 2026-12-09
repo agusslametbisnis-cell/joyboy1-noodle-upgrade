@@ -4,16 +4,16 @@
 Writes a single plain-text sentence (max 180 characters) describing the
 single best real-world upgrade for a packet of instant noodles to
 /output/entry.txt. The upgrade is one clear move: tossing the drained
-noodles in sizzling brown butter and parmesan, so the bowl turns glossy,
-nutty, and restaurant-rich.
+noodles in sizzling brown butter and a snowfall of parmesan, so the bowl
+turns glossy, nutty, and restaurant-rich.
 """
 
 import os
 
 ENTRY = (
-    "Toss the drained noodles in sizzling brown butter and parmesan "
-    "until every strand turns glossy, nutty, and rich enough to pass "
-    "for a restaurant bowl."
+    "Toss the drained noodles in sizzling brown butter and a snowfall "
+    "of parmesan until every strand turns glossy, nutty, and rich "
+    "enough to pass for a restaurant bowl."
 )
 
 
